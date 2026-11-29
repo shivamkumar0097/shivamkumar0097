@@ -5,21 +5,17 @@
       <stop offset="0" stop-color="#4285F4" stop-opacity="0.9" />
       <stop offset="1" stop-color="#4285F4" stop-opacity="0" />
     </radialGradient>
+    <radialGradient id="b-blue2">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.85" />
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0" />
+    </radialGradient>
     <radialGradient id="b-purple">
       <stop offset="0" stop-color="#9B72CB" stop-opacity="0.9" />
       <stop offset="1" stop-color="#9B72CB" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="b-pink">
-      <stop offset="0" stop-color="#D96570" stop-opacity="0.9" />
-      <stop offset="1" stop-color="#D96570" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="b-cyan">
-      <stop offset="0" stop-color="#4ECDE6" stop-opacity="0.85" />
-      <stop offset="1" stop-color="#4ECDE6" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="b-amber">
-      <stop offset="0" stop-color="#F59E0B" stop-opacity="0.8" />
-      <stop offset="1" stop-color="#F59E0B" stop-opacity="0" />
+    <radialGradient id="b-purple2">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.85" />
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0" />
     </radialGradient>
     <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="60" />
@@ -33,24 +29,20 @@
 
   <g filter="url(#soft)">
     <g>
-      <circle cx="200" cy="120" r="320" fill="url(#b-blue)" />
-      <animateTransform attributeName="transform" type="translate" values="0 0; 220 60; 60 140; 0 0" dur="14s" repeatCount="indefinite" />
+      <circle cx="220" cy="120" r="320" fill="url(#b-blue)" />
+      <animateTransform attributeName="transform" type="translate" values="0 0; 240 80; 40 160; 0 0" dur="14s" repeatCount="indefinite" />
     </g>
     <g>
-      <circle cx="600" cy="300" r="360" fill="url(#b-purple)" />
-      <animateTransform attributeName="transform" type="translate" values="0 0; -160 -90; 120 -40; 0 0" dur="16s" repeatCount="indefinite" />
+      <circle cx="620" cy="300" r="360" fill="url(#b-purple)" />
+      <animateTransform attributeName="transform" type="translate" values="0 0; -180 -100; 140 -30; 0 0" dur="17s" repeatCount="indefinite" />
     </g>
     <g>
-      <circle cx="1000" cy="140" r="340" fill="url(#b-pink)" />
-      <animateTransform attributeName="transform" type="translate" values="0 0; -220 80; -60 150; 0 0" dur="18s" repeatCount="indefinite" />
+      <circle cx="980" cy="120" r="320" fill="url(#b-blue2)" />
+      <animateTransform attributeName="transform" type="translate" values="0 0; -220 90; -60 170; 0 0" dur="16s" repeatCount="indefinite" />
     </g>
     <g>
-      <circle cx="760" cy="80" r="260" fill="url(#b-cyan)" />
-      <animateTransform attributeName="transform" type="translate" values="0 0; 120 120; -180 60; 0 0" dur="15s" repeatCount="indefinite" />
-    </g>
-    <g>
-      <circle cx="420" cy="340" r="260" fill="url(#b-amber)" />
-      <animateTransform attributeName="transform" type="translate" values="0 0; 180 -120; -80 -60; 0 0" dur="20s" repeatCount="indefinite" />
+      <circle cx="420" cy="340" r="280" fill="url(#b-purple2)" />
+      <animateTransform attributeName="transform" type="translate" values="0 0; 200 -140; -90 -70; 0 0" dur="19s" repeatCount="indefinite" />
     </g>
   </g>
 
