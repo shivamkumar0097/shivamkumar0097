@@ -1,66 +1,21 @@
-﻿```text
-Last login: today on github.com
+﻿<div align="center">
 
-shivam@github:~$ whoami
-Shivam Kumar — Frontend Developer
+<img src="./assets/terminal-profile.svg" alt="Shivam Kumar — Frontend Developer" width="100%">
 
-shivam@github:~$ cat about.md
-Building fast, private web apps with React, JavaScript and modern CSS.
-Sweating the last 10% — motion, spacing, speed and the tiny details.
-Currently open to work and up for a good frontend challenge.
+<p>
+  <a href="https://shivamkumar0097.netlify.app"><img src="https://img.shields.io/badge/Portfolio-shivamkumar0097-f59e0b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://github.com/shivamkumar0097?tab=repositories"><img src="https://img.shields.io/badge/GitHub-shivamkumar0097-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/shivamkumar0097"><img src="https://img.shields.io/badge/LinkedIn-shivamkumar0097-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:shivamkr8135@gmail.com"><img src="https://img.shields.io/badge/Email-shivamkr8135%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-shivam@github:~$ ls projects/
-chatwaveofficial/  pdfstudio-free/  CortexAI/   campus-store/
-my-portfolio/      movie-search/    WebCart/    Weather-App/
+<p>
+  <a href="https://github.com/shivamkumar0097/chatwaveofficial"><img src="https://img.shields.io/badge/ChatWave-React_%2B_Supabase-1f6feb?style=for-the-badge&logo=signal&logoColor=white" alt="ChatWave"></a>
+  <a href="https://github.com/shivamkumar0097/pdfstudio-free"><img src="https://img.shields.io/badge/PDF_Studio-18_tools-8957e5?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="PDF Studio"></a>
+  <a href="https://github.com/shivamkumar0097/CortexAI"><img src="https://img.shields.io/badge/CortexAI-Live-238636?style=for-the-badge&logo=openai&logoColor=white" alt="CortexAI"></a>
+  <a href="https://github.com/shivamkumar0097/campus-store"><img src="https://img.shields.io/badge/Campus_Store-React-f59e0b?style=for-the-badge&logo=react&logoColor=white" alt="Campus Store"></a>
+  <a href="https://github.com/shivamkumar0097/my-portfolio"><img src="https://img.shields.io/badge/Portfolio_Site-Framer_Motion-06b6d4?style=for-the-badge&logo=framer&logoColor=white" alt="Portfolio Site"></a>
+  <a href="https://github.com/shivamkumar0097/movie-search"><img src="https://img.shields.io/badge/Movie_Search-React-ea4a35?style=for-the-badge&logo=imdb&logoColor=white" alt="Movie Search"></a>
+</p>
 
-shivam@github:~$ cat skills.json
-{
-  "frontend": ["React", "JavaScript", "TypeScript", "Tailwind CSS"],
-  "backend":  ["Node.js", "Supabase"],
-  "tools":    ["Vite", "Git", "Framer Motion", "GSAP"]
-}
-
-shivam@github:~$ ./connect --help
-portfolio : shivamkumar0097.netlify.app
-email     : shivamkr8135@gmail.com
-linkedin  : linkedin.com/in/shivamkumar0097
-
-shivam@github:~$ _
-```
-
-## ~/projects
-
-| $ cd | description | open |
-| --- | --- | --- |
-| `chatwaveofficial` | Real-time messaging with 1:1 and group chats, calls, file sharing, reactions and read receipts | [live](https://chatwaveofficial.vercel.app) · [src](https://github.com/shivamkumar0097/chatwaveofficial) |
-| `pdfstudio-free` | 18 browser-based PDF tools — free, fast and private | [live](https://pdfstudio-free.netlify.app) · [src](https://github.com/shivamkumar0097/pdfstudio-free) |
-| `CortexAI` | An AI-powered web app built with React | [live](https://cortexai-three.vercel.app) · [src](https://github.com/shivamkumar0097/CortexAI) |
-| `campus-store` | Student storefront with search, filters, wishlist, cart and checkout | [live](https://campus-storee.netlify.app) · [src](https://github.com/shivamkumar0097/campus-store) |
-| `my-portfolio` | Animated case studies built with React, Framer Motion and GSAP | [live](https://shivamkumar0097.netlify.app) · [src](https://github.com/shivamkumar0097/my-portfolio) |
-| `movie-search` | Search any movie and browse posters, ratings and details | [live](https://search-any-moviee.netlify.app) · [src](https://github.com/shivamkumar0097/movie-search) |
-
-<details>
-<summary>$ ls projects/ --all</summary>
-
-- `WebCart` — shopping site built with frontend and localStorage — [live](https://webcartofficial.netlify.app) · [src](https://github.com/shivamkumar0097/WebCart)
-- `Weather-App` — live temperature, humidity and wind for any city — [live](https://today-weathercheck.netlify.app) · [src](https://github.com/shivamkumar0097/Weather-App)
-- `GitHub-Profile-Finder` — fetch and display GitHub profiles using the REST API — [src](https://github.com/shivamkumar0097/GitHub-Profile-Finder)
-- `github-analyzer` — explore GitHub account data — [src](https://github.com/shivamkumar0097/github-analyzer)
-- `Joblab` — job and internship finder for BCA students — [src](https://github.com/shivamkumar0097/Joblab)
-
-</details>
-
-## ~/connect
-
-```text
-$ open https://shivamkumar0097.netlify.app
-$ open https://www.linkedin.com/in/shivamkumar0097
-$ mail shivamkr8135@gmail.com
-```
-
-[portfolio](https://shivamkumar0097.netlify.app) · [linkedin](https://www.linkedin.com/in/shivamkumar0097) · [email](mailto:shivamkr8135@gmail.com) · [all repos](https://github.com/shivamkumar0097?tab=repositories)
-
-```text
-shivam@github:~$ echo "Thanks for stopping by."
-Thanks for stopping by.
-```
+</div>
