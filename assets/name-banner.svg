@@ -108,8 +108,8 @@
     <animate attributeName="opacity" values="0.25;0.55;0.25" dur="14s" repeatCount="indefinite" />
   </rect>
 
-  <text x="600" y="200" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="86" font-weight="800" letter-spacing="2" fill="#C084FC" opacity="0.55" filter="url(#nameGlow)">Shivam Kumar</text>
-  <text x="600" y="200" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="86" font-weight="800" letter-spacing="2" fill="url(#nameGrad)" stroke="#0f172a" stroke-opacity="0.25" stroke-width="0.8" paint-order="stroke fill" filter="url(#tshadow)">Shivam Kumar</text>
+  <text x="600" y="200" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="86" font-weight="800" letter-spacing="2" fill="#C084FC" opacity="0.55" filter="url(#nameGlow)">SHIVȺM KUMȺR</text>
+  <text x="600" y="200" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="86" font-weight="800" letter-spacing="2" fill="url(#nameGrad)" stroke="#0f172a" stroke-opacity="0.25" stroke-width="0.8" paint-order="stroke fill" filter="url(#tshadow)">SHIVȺM KUMȺR</text>
 
   <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="26" fill="#ffffff" fill-opacity="0.92">
     <text x="600" y="278" text-anchor="middle" clip-path="url(#tw1)">Frontend Developer</text>
