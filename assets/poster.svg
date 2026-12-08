@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="160" viewBox="0 0 1000 160" role="img" aria-labelledby="title desc">
   <title id="title">Shivam Kumar — Frontend Developer</title>
-  <desc id="desc">A wide, thin editorial banner for Shivam Kumar, frontend developer and BCA student from Dhanbad, India.</desc>
+  <desc id="desc">A wide editorial banner for Shivam Kumar, frontend developer and BCA student from Dhanbad, India.</desc>
 
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#14262b" stroke-width="0.6" opacity="0.07"/>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#7fb3b8" opacity="0.16"/>
     </pattern>
     <clipPath id="frame">
       <rect x="0" y="0" width="1000" height="160"/>
@@ -12,29 +12,25 @@
   </defs>
 
   <g clip-path="url(#frame)">
-    <rect width="1000" height="160" fill="#9fc4c2"/>
-    <rect width="1000" height="160" fill="url(#grid)"/>
+    <rect width="1000" height="160" fill="#153039"/>
+    <rect width="1000" height="160" fill="url(#dots)"/>
 
-    <rect x="740" y="0" width="260" height="160" fill="#1f404b"/>
-    <circle cx="870" cy="66" r="40" fill="#2c5364"/>
-    <circle cx="842" cy="52" r="16" fill="#36bcf7" opacity="0.9"/>
-    <path d="M760 160C760 118 812 104 870 104C928 104 980 118 980 160Z" fill="#2c5364"/>
-    <path d="M780 160C780 128 820 116 870 116C920 116 960 128 960 160Z" fill="#36bcf7" opacity="0.18"/>
-    <path d="M824 24C846 14 876 12 898 18" fill="none" stroke="#b9d6dc" stroke-width="1.2" opacity="0.55"/>
-    <path d="M834 34C852 27 874 26 892 30" fill="none" stroke="#b9d6dc" stroke-width="1.2" opacity="0.3"/>
-    <text x="762" y="28" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#b9d6dc" opacity="0.75">01 / 01</text>
-    <text x="870" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="3" fill="#b9d6dc" opacity="0.7">BUILDING IN PUBLIC</text>
+    <text x="920" y="112" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="900" fill="none" stroke="#36bcf7" stroke-width="1.6" opacity="0.16">S</text>
 
-    <text x="40" y="34" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="3.5" fill="#24434d">GITHUB PROFILE — 2026</text>
-    <path d="M40 46H704" stroke="#14262b" stroke-width="1.4" opacity="0.35"/>
-    <circle cx="660" cy="30" r="3.5" fill="#c94825"/>
-    <circle cx="674" cy="30" r="3.5" fill="#36bcf7"/>
-    <circle cx="688" cy="30" r="3.5" fill="#24434d"/>
+    <text x="36" y="32" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="3.4" fill="#7fb3b8">GITHUB PROFILE — 2026</text>
+    <path d="M36 44H964" stroke="#7fb3b8" stroke-width="1" opacity="0.3"/>
 
-    <text x="34" y="108" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="900" letter-spacing="-3" fill="#14262b">SHIVAM KUMAR</text>
-    <rect x="40" y="118" width="112" height="6" fill="#c94825"/>
-    <text x="40" y="144" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.2" fill="#c94825">FRONTEND DEVELOPER · DHANBAD, INDIA</text>
+    <text x="30" y="104" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="900" letter-spacing="-3" fill="#e6e1d3">SHIVAM KUMAR</text>
+    <path d="M36 116H164" stroke="#c94825" stroke-width="5"/>
 
-    <path d="M14 14h22M14 14v22M986 14h-22M986 14v22M14 146h22M14 146v-22M986 146h-22M986 146v-22" fill="none" stroke="#14262b" stroke-width="1.8" opacity="0.45"/>
+    <text x="36" y="144" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2" fill="#36bcf7">BASED IN</text>
+    <text x="106" y="144" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#e6e1d3">Dhanbad, India</text>
+    <text x="270" y="144" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2" fill="#36bcf7">FOCUS</text>
+    <text x="326" y="144" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#e6e1d3">Frontend · Motion</text>
+    <text x="510" y="144" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2" fill="#36bcf7">STACK</text>
+    <text x="562" y="144" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#e6e1d3">React · JS · GSAP</text>
+
+    <circle cx="958" cy="30" r="5" fill="#c94825"/>
+    <path d="M12 12h20M12 12v20M988 12h-20M988 12v20M12 148h20M12 148v-20M988 148h-20M988 148v-20" fill="none" stroke="#e6e1d3" stroke-width="1.6" opacity="0.35"/>
   </g>
 </svg>
