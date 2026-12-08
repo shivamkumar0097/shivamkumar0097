@@ -1,11 +1,11 @@
 
       <svg
         width="854"
-        height="190"
+        height="140"
         xmlns="http://www.w3.org/2000/svg"
         xmlns:xlink="http://www.w3.org/1999/xlink"
         style="z-index:1;position:relative"
-        viewBox="0 0 854 190"
+        viewBox="0 0 854 140"
       >
         <style>
       .text {   font-size: 40px;   font-weight: 700;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } .desc {   font-size: 20px;   font-weight: 500;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } 
@@ -17,7 +17,7 @@
               </linearGradient>
             </defs>
         
-      <g transform="translate(427, 95) scale(1, 1) translate(-427, -95)">
+      <g transform="translate(427, 70) scale(1, 1) translate(-427, -70)">
         <path d="" fill="url(#linear)" opacity="0.4" >
           <animate
               attributeName="d"
@@ -27,7 +27,7 @@
               calcmod="spline"
               keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
               begin="0s"
-              values="M0 0L 0 110Q 213.5 150 427 120T 854 145L 854 0 Z;M0 0L 0 135Q 213.5 150 427 130T 854 120L 854 0 Z;M0 0L 0 155Q 213.5 125 427 155T 854 120L 854 0 Z;M0 0L 0 110Q 213.5 150 427 120T 854 145L 854 0 Z">
+              values="M0 0L 0 81Q 213.5 111 427 89T 854 107L 854 0 Z;M0 0L 0 100Q 213.5 111 427 96T 854 89L 854 0 Z;M0 0L 0 115Q 213.5 92 427 115T 854 89L 854 0 Z;M0 0L 0 81Q 213.5 111 427 89T 854 107L 854 0 Z">
           </animate>
         </path>
         <path d="" fill="url(#linear)" opacity="0.4" >
@@ -39,7 +39,7 @@
             calcmod="spline"
             keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
             begin="0s"
-            values="M0 0L 0 118Q 213.5 158 427 128T 854 153L 854 0 Z;M0 0L 0 143Q 213.5 158 427 138T 854 128L 854 0 Z;M0 0L 0 163Q 213.5 133 427 163T 854 128L 854 0 Z;M0 0L 0 118Q 213.5 158 427 128T 854 153L 854 0 Z">
+            values="M0 0L 0 87Q 213.5 117 427 95T 854 113L 854 0 Z;M0 0L 0 106Q 213.5 117 427 102T 854 95L 854 0 Z;M0 0L 0 121Q 213.5 98 427 121T 854 95L 854 0 Z;M0 0L 0 87Q 213.5 117 427 95T 854 113L 854 0 Z">
           </animate>
         </path>
       </g>
