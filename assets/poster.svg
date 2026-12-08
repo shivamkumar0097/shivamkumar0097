@@ -12,28 +12,28 @@
   </defs>
 
   <g clip-path="url(#frame)">
-    <rect width="1000" height="160" fill="#efe9df"/>
+    <rect width="1000" height="160" fill="#9fc4c2"/>
     <rect width="1000" height="160" fill="url(#grid)"/>
 
-    <rect x="740" y="0" width="260" height="160" fill="#24434d"/>
+    <rect x="740" y="0" width="260" height="160" fill="#1f404b"/>
     <circle cx="870" cy="66" r="40" fill="#2c5364"/>
     <circle cx="842" cy="52" r="16" fill="#36bcf7" opacity="0.9"/>
     <path d="M760 160C760 118 812 104 870 104C928 104 980 118 980 160Z" fill="#2c5364"/>
     <path d="M780 160C780 128 820 116 870 116C920 116 960 128 960 160Z" fill="#36bcf7" opacity="0.18"/>
-    <path d="M824 24C846 14 876 12 898 18" fill="none" stroke="#efe9df" stroke-width="1.2" opacity="0.55"/>
-    <path d="M834 34C852 27 874 26 892 30" fill="none" stroke="#efe9df" stroke-width="1.2" opacity="0.3"/>
-    <text x="762" y="28" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#efe9df" opacity="0.75">01 / 01</text>
-    <text x="870" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="3" fill="#efe9df" opacity="0.7">BUILDING IN PUBLIC</text>
+    <path d="M824 24C846 14 876 12 898 18" fill="none" stroke="#b9d6dc" stroke-width="1.2" opacity="0.55"/>
+    <path d="M834 34C852 27 874 26 892 30" fill="none" stroke="#b9d6dc" stroke-width="1.2" opacity="0.3"/>
+    <text x="762" y="28" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#b9d6dc" opacity="0.75">01 / 01</text>
+    <text x="870" y="149" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="3" fill="#b9d6dc" opacity="0.7">BUILDING IN PUBLIC</text>
 
     <text x="40" y="34" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="3.5" fill="#24434d">GITHUB PROFILE — 2026</text>
     <path d="M40 46H704" stroke="#14262b" stroke-width="1.4" opacity="0.35"/>
-    <circle cx="660" cy="30" r="3.5" fill="#e8663d"/>
+    <circle cx="660" cy="30" r="3.5" fill="#c94825"/>
     <circle cx="674" cy="30" r="3.5" fill="#36bcf7"/>
     <circle cx="688" cy="30" r="3.5" fill="#24434d"/>
 
     <text x="34" y="108" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="900" letter-spacing="-3" fill="#14262b">SHIVAM KUMAR</text>
-    <rect x="40" y="118" width="112" height="6" fill="#e8663d"/>
-    <text x="40" y="144" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.2" fill="#e8663d">FRONTEND DEVELOPER · DHANBAD, INDIA</text>
+    <rect x="40" y="118" width="112" height="6" fill="#c94825"/>
+    <text x="40" y="144" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.2" fill="#c94825">FRONTEND DEVELOPER · DHANBAD, INDIA</text>
 
     <path d="M14 14h22M14 14v22M986 14h-22M986 14v22M14 146h22M14 146v-22M986 146h-22M986 146v-22" fill="none" stroke="#14262b" stroke-width="1.8" opacity="0.45"/>
   </g>
